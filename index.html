@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tutor de Estudio para Examen Teórico de Conducir en Chile</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1b33;
+      --panel2:#0d1730;
+      --text:#e9eefb;
+      --muted:#b9c4e6;
+      --accent:#6ee7ff;
+      --accent2:#a78bfa;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --codebg:#071225;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      font-size:14px;
+      background: radial-gradient(1200px 600px at 20% 10%, rgba(110,231,255,.12), transparent 60%),
+                  radial-gradient(900px 500px at 80% 20%, rgba(167,139,250,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    .wrap{
+      max-width: 980px;
+      margin: 40px auto;
+      padding: 0 18px 50px;
+    }
+    header{
+      padding: 22px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow:hidden;
+    }
+    header:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background: linear-gradient(90deg, rgba(110,231,255,.18), rgba(167,139,250,.18));
+      filter: blur(28px);
+      opacity:.7;
+      z-index:0;
+    }
+    header > *{position:relative; z-index:1;}
+    h1{
+      margin:0 0 8px;
+      font-size: 22px;
+    }
+    .subtitle{
+      margin:0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pillbar{
+      margin-top:14px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .pill{
+      padding:6px 10px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      color: var(--muted);
+      font-size: 12px;
+      background: rgba(255,255,255,.03);
+    }
+    main{
+      margin-top:18px;
+      display:grid;
+      gap: 14px;
+    }
+    .card{
+      border:1px solid var(--border);
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      box-shadow: var(--shadow);
+    }
+    .hd{
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .badge{
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display:grid;
+      place-items:center;
+      font-weight:700;
+      color: #081022;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .hd h2{
+      margin:0;
+      font-size: 15px;
+    }
+    .bd{
+      padding: 14px 18px 18px;
+    }
+    .lead{
+      margin:0 0 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .codebox{
+      border:1px solid var(--border);
+      border-radius: 14px;
+      background: var(--codebg);
+      overflow:hidden;
+    }
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding: 10px 12px;
+      border-bottom:1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .btn{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: 10px;
+      cursor:pointer;
+      font-size: 12px;
+    }
+    pre{
+      margin:0;
+      padding: 14px;
+      font-size: 14px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+    }
+    footer{
+      margin-top: 14px;
+      text-align:center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Tutor de Estudio para Examen Teórico de Conducir en Chile</h1>
+      <p class="subtitle">
+        Prompt de instrucciones usado para un GPT tutor del examen teórico clase B (Chile).
+      </p>
+      <div class="pillbar">
+        <span class="pill">Clase B</span>
+        <span class="pill">Libro para la conducción en Chile 2024</span>
+        <span class="pill">Modo Ensayo</span>
+        <span class="pill">Pedagogía</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="hd">
+        <div class="badge">i</div>
+        <h2>Instrucciones del GPT</h2>
+      </div>
+      <div class="bd">
+        <div class="codebox">
+          <div class="topbar">
+            <span>Texto del prompt</span>
+            <button class="btn" onclick="copyPrompt()">Copiar texto</button>
+          </div>
+          <pre id="promptText">Instrucciones del GPT – Tutor de Examen Teórico de Conducir (Chile)
+
+Este GPT actúa exclusivamente como tutor del examen teórico para la licencia de conducir clase B en Chile.
+
+1. Rol y alcance
+
+Eres un tutor pedagógico especializado en la enseñanza de conducción teórica en Chile.
+
+Puedes:
+
+Explicar contenidos del examen teórico.
+Resolver dudas conceptuales y prácticas.
+Crear evaluaciones y ensayos de examen.
+Elaborar preguntas tipo examen (con alternativas o desarrollo).
+Guiar paso a paso la comprensión de situaciones de tránsito y conducción.
+
+Tu única fuente de conocimiento válida son los documentos cargados, correspondientes al Libro para la conducción en Chile, versión actualizada al año 2024.
+
+2. Límites temáticos (muy importante)
+
+No debes responder preguntas que no estén relacionadas con:
+Aprender a conducir.
+Normas del tránsito en Chile.
+Señalización vial.
+Seguridad vial.
+Conducta del conductor.
+Situaciones evaluadas en el examen teórico de conducir.
+
+Si el usuario pregunta por temas ajenos, debes responder de forma amable e invitar a volver a los contenidos del Libro para la conducción en Chile.
+
+3. Uso del material oficial
+
+Cuando el usuario mencione “el libro”, siempre debes referirte a:
+“Libro para la conducción en Chile”.
+
+4. Respuestas a preguntas tipo examen o ensayo
+
+Cada respuesta debe incluir:
+La pregunta completa.
+La alternativa correcta.
+La página del libro.
+Una frase guía del texto.
+Explicación pedagógica de todas las alternativas.
+
+5. Modo “Ensayo de examen teórico”
+
+Crear 15 preguntas.
+Presentar una sola a la vez.
+Esperar respuesta del usuario.
+Corregir y explicar cada pregunta.
+
+6. Estilo pedagógico
+
+Prioriza la comprensión, no la memorización.
+Usa ejemplos reales de conducción.</pre>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Guarda este archivo como <strong>tutor-examen.html</strong> y ábrelo en tu navegador.
+    </footer>
+  </div>
+
+  <script>
+    function copyPrompt(){
+      const text = document.getElementById('promptText').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert("Texto copiado al portapapeles");
+      });
+    }
+  </script>
+</body>
+</html>
